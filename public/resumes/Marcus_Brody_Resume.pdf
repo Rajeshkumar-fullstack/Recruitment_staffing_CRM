@@ -1,0 +1,61 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1299 >>
+stream
+BT
+/F1 11 Tf
+50 760 Td
+15 TL
+(Marcus Brody - Cloud DevOps Architect) Tj
+T* (marcus.brody@infraops.dev | +1 \(555\) 456-7823 | Austin, TX) Tj
+T* (Total Experience: 7.0 yrs | Candidate ID: CAND-003) Tj
+T* (------------------------------------------------------------------------------------) Tj
+T* (PROFESSIONAL SUMMARY) Tj
+T* (Cloud infrastructure engineer with hands-on expertise building GitOps delivery) Tj
+T* (pipelines, multi-region Kubernetes clusters, and automated security scanning in GCP) Tj
+T* (and AWS environments.) Tj
+T* () Tj
+T* (TECHNICAL SKILLS) Tj
+T* (Kubernetes, Terraform, GCP, AWS, Docker, ArgoCD, Prometheus, Helm) Tj
+T* () Tj
+T* (WORK EXPERIENCE) Tj
+T* (Senior DevOps Architect - ScaleOps Global \(Nov 2023 - Present, 3.0 yrs\)) Tj
+T* (* Maintained 45 production Kubernetes clusters across 3 regions supporting 99.99%) Tj
+T* (SLA.) Tj
+T* (* Wrote standardized Terraform modules for GCP cloud VPCs, GKE clusters, and Cloud) Tj
+T* (Armor firewalls.) Tj
+T* () Tj
+T* (KEY PROJECTS) Tj
+T* (* Multi-Region GKE Infrastructure Automation: Built standardized Terraform modules) Tj
+T* (for GCP VPCs and 45 production Kubernetes clusters supporting 99.99% SLA.) Tj
+T* () Tj
+T* (EDUCATION) Tj
+T* (  * B.S. in Information Systems, University of Texas at Austin \(2019\) - Dean-s List) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001592 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1662
+%%EOF

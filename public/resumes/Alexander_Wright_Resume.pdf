@@ -1,0 +1,74 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2159 >>
+stream
+BT
+/F1 11 Tf
+50 760 Td
+15 TL
+(Alexander Wright - Senior Full Stack Engineer) Tj
+T* (a.wright@enterprise-cloud.io | +1 \(555\) 234-8901 | San Francisco, CA) Tj
+T* (Total Experience: 6.5 yrs | Candidate ID: CAND-001) Tj
+T* (------------------------------------------------------------------------------------) Tj
+T* (PROFESSIONAL SUMMARY) Tj
+T* (Seasoned full-stack developer with 6+ years building distributed React/Node) Tj
+T* (micro-frontends and cloud-native services. Proven track record leading frontend) Tj
+T* (performance initiatives and architecting GraphQL APIs for 2M+ active enterprise) Tj
+T* (users.) Tj
+T* () Tj
+T* (TECHNICAL SKILLS) Tj
+T* (React, TypeScript, Node.js, AWS, GraphQL, PostgreSQL, Docker, Tailwind CSS) Tj
+T* () Tj
+T* (WORK EXPERIENCE) Tj
+T* (Senior Full Stack Engineer - Apex Cloud Solutions \(Jun 2024 - Present, 2.5 yrs\)) Tj
+T* (* Led architecture of modular micro-frontend dashboard serving 120k daily active) Tj
+T* (enterprise accounts.) Tj
+T* (* Migrated legacy REST APIs to unified Apollo GraphQL federation, reducing client) Tj
+T* (latency by 38%.) Tj
+T* (* Mentored 4 junior engineers on React best practices and comprehensive unit test) Tj
+T* (coverage with Vitest.) Tj
+T* (Software Engineer II - Veloce Data Systems \(Aug 2020 - May 2024, 4.0 yrs\)) Tj
+T* (* Developed real-time financial reporting views using React, TypeScript, and) Tj
+T* (WebSocket subscriptions.) Tj
+T* (* Optimized PostgreSQL query execution plans, resolving database locking bottlenecks) Tj
+T* (during peak trading hours.) Tj
+T* (* Built CI/CD pipeline using GitHub Actions and AWS ECS for zero-downtime blue/green) Tj
+T* (deployments.) Tj
+T* () Tj
+T* (KEY PROJECTS) Tj
+T* (* Unified Apollo GraphQL Federation: Migrated legacy REST APIs to unified Apollo) Tj
+T* (GraphQL federation, reducing client latency by 38%.) Tj
+T* (* Modular Micro-Frontend Enterprise Dashboard: Architected distributed) Tj
+T* (React/TypeScript micro-frontend platform serving 120k daily active enterprise) Tj
+T* (accounts.) Tj
+T* () Tj
+T* (EDUCATION) Tj
+T* (  * B.S. in Computer Science, University of California, Berkeley \(2019\) - Magna Cum Laude \(GPA 3.85/4.0\)) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002452 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2522
+%%EOF

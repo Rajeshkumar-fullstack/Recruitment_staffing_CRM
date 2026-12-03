@@ -1,0 +1,71 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2066 >>
+stream
+BT
+/F1 11 Tf
+50 760 Td
+15 TL
+(Sophia Patel - Lead AI/ML Engineer) Tj
+T* (sophia.patel@datastream.net | +1 \(555\) 345-6712 | Seattle, WA) Tj
+T* (Total Experience: 8.0 yrs | Candidate ID: CAND-002) Tj
+T* (------------------------------------------------------------------------------------) Tj
+T* (PROFESSIONAL SUMMARY) Tj
+T* (Senior machine learning engineer and researcher specialized in LLM alignment,) Tj
+T* (speculative decoding, and scalable inference infrastructure. Authored 3 top-tier) Tj
+T* (conference papers on parameter-efficient fine-tuning.) Tj
+T* () Tj
+T* (TECHNICAL SKILLS) Tj
+T* (Python, PyTorch, LLMs, FastAPI, MLOps, CUDA, vLLM, Ray, Transformers) Tj
+T* () Tj
+T* (WORK EXPERIENCE) Tj
+T* (Staff ML Engineer - NeuralCraft AI \(Apr 2023 - Present, 3.5 yrs\)) Tj
+T* (* Spearheaded development of 70B parameter open-weights reasoning model with FP8) Tj
+T* (quantizations.) Tj
+T* (* Built high-throughput distributed inference cluster serving 450 requests/sec with) Tj
+T* (vLLM and TensorRT-LLM.) Tj
+T* (* Reduced generation latency by 42% through speculative drafting and custom KV-cache) Tj
+T* (eviction policies.) Tj
+T* (Senior Deep Learning Engineer - Cognitive Engine Corp \(Sep 2018 - Mar 2023, 4.5 yrs\)) Tj
+T* (* Engineered end-to-end multimodal transformer pipelines for structured document) Tj
+T* (extraction.) Tj
+T* (* Managed GPU compute budget on AWS \(p4d.24xlarge\) and implemented automated Spot) Tj
+T* (instance checkpoints.) Tj
+T* () Tj
+T* (KEY PROJECTS) Tj
+T* (* 70B Open-Weights Reasoning Model \(FP8\): Spearheaded development of 70B parameter) Tj
+T* (open-weights reasoning model with FP8 quantizations and speculative drafting.) Tj
+T* (* Distributed vLLM Inference Cluster: Built high-throughput distributed inference) Tj
+T* (cluster serving 450 requests/sec with 42% lower latency.) Tj
+T* () Tj
+T* (EDUCATION) Tj
+T* (  * M.S. in Computer Science \(AI Specialization\), University of Washington \(2018\) - Dean-s Honor List) Tj
+T* (  * B.S. in Electrical & Computer Engineering, Purdue University \(2016\) - Summa Cum Laude) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002359 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2429
+%%EOF

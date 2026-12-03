@@ -1,0 +1,61 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1310 >>
+stream
+BT
+/F1 11 Tf
+50 760 Td
+15 TL
+(Elena Rostova - Senior Product Designer) Tj
+T* (elena.rostova@designcraft.org | +1 \(555\) 567-8934 | New York, NY) Tj
+T* (Total Experience: 5.2 yrs | Candidate ID: CAND-004) Tj
+T* (------------------------------------------------------------------------------------) Tj
+T* (PROFESSIONAL SUMMARY) Tj
+T* (Product designer focusing on enterprise workflows, design tokens, and user research.) Tj
+T* (Passionate about turning complex multi-step data pipelines into effortless user) Tj
+T* (interactions.) Tj
+T* () Tj
+T* (TECHNICAL SKILLS) Tj
+T* (Figma, Design Systems, UX Research, Design Tokens, Prototyping, User Testing) Tj
+T* () Tj
+T* (WORK EXPERIENCE) Tj
+T* (Senior Product Designer - Studio Hexagon \(May 2024 - Present, 2.5 yrs\)) Tj
+T* (* Architected design system adopted by 18 engineering teams, saving ~400 dev hours) Tj
+T* (per quarter.) Tj
+T* (* Redesigned core onboarding flow, increasing 30-day user activation from 64% to) Tj
+T* (79%.) Tj
+T* () Tj
+T* (KEY PROJECTS) Tj
+T* (* Enterprise Design Token System: Architected unified design token library adopted) Tj
+T* (by 18 engineering teams, saving ~400 dev hours per quarter.) Tj
+T* () Tj
+T* (EDUCATION) Tj
+T* (  * B.F.A. in Interaction Design, Rhode Island School of Design \(RISD\) \(2021\) - Departmental Honors) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001603 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1673
+%%EOF

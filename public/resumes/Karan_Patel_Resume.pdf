@@ -1,0 +1,59 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1180 >>
+stream
+BT
+/F1 11 Tf
+50 760 Td
+15 TL
+(Karan Patel - Cybersecurity Lead) Tj
+T* (karan.patel@shieldops.io | +1 \(555\) 012-3489 | Dallas, TX) Tj
+T* (Total Experience: 6.2 yrs | Candidate ID: CAND-009) Tj
+T* (------------------------------------------------------------------------------------) Tj
+T* (PROFESSIONAL SUMMARY) Tj
+T* (Security architect certified in CISSP and AWS Security Specialty. Specialized in) Tj
+T* (zero-trust architectures, automated penetration testing, and achieving SOC 2 Type II) Tj
+T* (compliance.) Tj
+T* () Tj
+T* (TECHNICAL SKILLS) Tj
+T* (Zero Trust, SOC 2, Penetration Testing, AWS IAM, SIEM, Threat Modeling) Tj
+T* () Tj
+T* (WORK EXPERIENCE) Tj
+T* (Cybersecurity Architect - DefendShield Corp \(Aug 2023 - Present, 3.2 yrs\)) Tj
+T* (* Led audit preparations securing SOC 2 Type II and ISO 27001 certifications with) Tj
+T* (zero non-conformities.) Tj
+T* () Tj
+T* (KEY PROJECTS) Tj
+T* (* SOC 2 Type II & ISO 27001 Readiness Program: Led audit preparations securing SOC 2) Tj
+T* (Type II and ISO 27001 certifications with zero non-conformities.) Tj
+T* () Tj
+T* (EDUCATION) Tj
+T* (  * B.S. in Cybersecurity Engineering, University of Texas at Dallas \(2020\)) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001473 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1543
+%%EOF
